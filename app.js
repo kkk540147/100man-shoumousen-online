@@ -32,7 +32,12 @@ function clamp(v,min,max){ return Math.max(min, Math.min(max, v)); }
 
 function initFirebase(){
   if (localTest) return false;
-  if (!window.firebaseConfig || firebaseConfig.apiKey.includes("PASTE_")) {
+  if (
+    typeof firebaseConfig === "undefined" ||
+    !firebaseConfig ||
+    !firebaseConfig.apiKey ||
+    firebaseConfig.apiKey.includes("PASTE_")
+  ) {
     alert("firebase-config.js にFirebase設定値を貼り付けてください。");
     return false;
   }
