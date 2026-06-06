@@ -1,4 +1,4 @@
-const firebaseConfig = {
+window.firebaseConfig = {
   apiKey: "AIzaSyAnCzlgNU7k2nyn507M3WapcWInUO3l60w",
   authDomain: "man-shoumousen-online.firebaseapp.com",
   databaseURL: "https://man-shoumousen-online-default-rtdb.asia-southeast1.firebasedatabase.app",
